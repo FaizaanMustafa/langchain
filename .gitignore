@@ -1,0 +1,15 @@
+
+# python-generated .gitignore file
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info/
+wheels/
+
+# virtual environment
+.venv
+
+# environment variables
+.env
